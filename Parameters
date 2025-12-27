@@ -1,0 +1,22 @@
+1. @Parameters
+Purpose
+    * Used to pass static values from the testng.xml file to test methods.
+    * Best for configuration-level data (browser name, environment, URL, etc.).
+
+Key Characteristics
+  * Values are defined in testng.xml
+  * Usually single set of values per test
+  * Suitable for cross-browser or environment configuration
+  * Less flexible for complex or large datasets
+
+2. @DataProvider
+    Purpose
+       * Used to supply multiple sets of data to a test method.
+       * Ideal for data-driven testing.
+Key Characteristics
+    * Data is provided programmatically
+    * Can return multiple rows of data
+    * Test runs once per data set
+    * Supports complex objects and dynamic data
+    * More flexible than @Parameters
+
