@@ -1,0 +1,34 @@
+import org.testng.annotations.Test;
+
+public class GroupingExample {
+
+    @Test(groups = {"Sanity"}, priority = 1)
+    public void sanityTest1() {
+        System.out.println("Sanity Test 1");
+    }
+
+    @Test(groups = {"Sanity"}, priority = 2)
+    public void sanityTest2() {
+        System.out.println("Sanity Test 2");
+    }
+
+    @Test(groups = {"Regression"}, priority = 3)
+    public void regressionTest1() {
+        System.out.println("Regression Test 1");
+    }
+
+    @Test(groups = {"Regression"}, priority = 4)
+    public void regressionTest2() {
+        System.out.println("Regression Test 2");
+    }
+
+    @Test(groups = {"EndToEnd"}, priority = 5)
+    public void endToEndTest1() {
+        System.out.println("EndToEnd Test 1");
+    }
+
+    @Test(groups = {"EndToEnd"}, priority = 6)
+    public void endToEndTest2() {
+        System.out.println("EndToEnd Test 2");
+    }
+}
